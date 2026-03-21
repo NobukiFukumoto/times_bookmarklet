@@ -1,4 +1,4 @@
-# Times CMIC Timesheet Auto-Fill Bookmarklet
+# Times Timesheet Auto-Fill Bookmarklet
 
 A bookmarklet that automatically fills in timesheet data on the EHRMS system (Times) using data from your clipboard.
 
