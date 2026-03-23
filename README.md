@@ -5,7 +5,7 @@ A bookmarklet that automatically fills in timesheet data on the EHRMS system (Ti
 ## Supported Page
 
 ```
-https://srv1.ehrms.jp/times_cmicgroup/TMS040_DAILY_SUBMISSION_HANDLE.do
+https://srv1.ehrms.jp/times_XXXXXXXX/TMS040_DAILY_SUBMISSION_HANDLE.do
 ```
 
 The bookmarklet will not run on any other URL.
