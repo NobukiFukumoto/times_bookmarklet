@@ -44,7 +44,7 @@ PROJECT_CODE\tACTIVITY_CODE\t01:30
 
 #### Time Formats
 
-- **Work hours & break times**: `HH:MM AM/PM` (e.g. `09:00 AM`, `06:30 PM`)
+- **Work hours & break times**: `HH:MM AM/PM` (e.g. `09:00 AM`, `07:30 PM`)
 - **Project hours**: `HH:MM` (e.g. `01:30`, `08:00`)
 
 ### 3. Run
